@@ -17,6 +17,7 @@ This repository is created for learning, practice, and portfolio purposes.
 ## 📸 Screenshots
 
  ![Modal Screenshot](faq.png) 
+ ![Modal Screenshot](qa.png) 
 
 
 ## 🧩 Components Included
